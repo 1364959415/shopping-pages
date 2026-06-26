@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>慢火餐厅 | 现代季节料理</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="慢火餐厅首页">
+        <span class="brand-mark">M</span>
+        <span>慢火餐厅</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#story">故事</a>
+        <a href="#menu">菜单</a>
+        <a href="#booking">预订</a>
+      </nav>
+      <a class="header-action" href="#booking">订位</a>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="餐厅首页首屏">
+        <img src="assets/restaurant-hero.png" alt="温暖灯光下的现代餐厅与餐桌菜品" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Seasonal Dining · Since 2018</p>
+          <h1>慢火烹出一桌恰到好处的夜晚</h1>
+          <p class="hero-copy">
+            以本地时令食材、开放式厨房与从容服务，呈现适合约会、聚会和重要晚餐的现代季节料理。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#booking">预约晚餐</a>
+            <a class="button button-secondary" href="#menu">查看菜单</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro" id="story">
+        <div>
+          <p class="section-kicker">我们的餐桌</p>
+          <h2>让食材有时间表达风味</h2>
+        </div>
+        <p>
+          慢火餐厅把每一季的新鲜蔬果、海鲜与手作酱汁放进开放式厨房。菜单不追求复杂堆叠，而是用炭烤、慢炖和清爽佐味，让每道菜都有清晰的香气与层次。
+        </p>
+      </section>
+
+      <section class="features" aria-label="餐厅特色">
+        <article>
+          <span>01</span>
+          <h3>每日现备</h3>
+          <p>主厨团队根据当日食材调整小菜、汤品和甜点，保持菜单的新鲜感。</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>开放厨房</h3>
+          <p>从炭火、煎台到装盘，完整感受一道菜被认真完成的过程。</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>轻松酒单</h3>
+          <p>自然酒、精酿和无酒精特调都能与菜单顺畅搭配。</p>
+        </article>
+      </section>
+
+      <section class="menu-section" id="menu">
+        <div class="section-heading">
+          <p class="section-kicker">Chef's Picks</p>
+          <h2>本季推荐</h2>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-item">
+            <div>
+              <h3>炭烤春鸡</h3>
+              <p>柠檬百里香、烟熏蒜泥、嫩叶沙拉</p>
+            </div>
+            <strong>¥128</strong>
+          </article>
+          <article class="menu-item">
+            <div>
+              <h3>慢炖牛颊</h3>
+              <p>红酒汁、烤根茎蔬菜、马铃薯泥</p>
+            </div>
+            <strong>¥168</strong>
+          </article>
+          <article class="menu-item">
+            <div>
+              <h3>番茄海鲜细面</h3>
+              <p>鲜虾、蛤蜊、罗勒油、手工细面</p>
+            </div>
+            <strong>¥138</strong>
+          </article>
+          <article class="menu-item">
+            <div>
+              <h3>焦糖布丁</h3>
+              <p>香草籽、海盐焦糖、季节莓果</p>
+            </div>
+            <strong>¥58</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="booking" id="booking">
+        <div>
+          <p class="section-kicker">Reserve</p>
+          <h2>今晚留一个靠窗的位置</h2>
+          <p>
+            营业时间为周二至周日 17:30 - 22:30。建议提前预约，8 人以上聚餐可联系我们定制菜单。
+          </p>
+        </div>
+        <form class="booking-form" aria-label="预订表单">
+          <label>
+            姓名
+            <input type="text" name="name" placeholder="你的姓名" />
+          </label>
+          <label>
+            日期
+            <input type="date" name="date" />
+          </label>
+          <label>
+            人数
+            <select name="guests">
+              <option>2 位</option>
+              <option>4 位</option>
+              <option>6 位</option>
+              <option>8 位以上</option>
+            </select>
+          </label>
+          <button type="submit">提交预订</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>慢火餐厅 · 上海市梧桐路 28 号</p>
+      <p>hello@slowflame.example · 021-8888-2026</p>
+    </footer>
+  </body>
+</html>
